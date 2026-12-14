@@ -1,5 +1,17 @@
-# Tidal / Scheduler
-Extract the ZIP, open a terminal in the port-demo folder and run `python -m http.server 8000`. Open http://localhost:8000 in a modern browser. No npm or internet required. Do not open index.html directly (module workers require HTTP).
-The D4 model, evaluator and Regret-2 source are included; the browser worker adapts D4 compact uniform HC/PLS and lazy tail/delay features with reconvergence. It uses 120 training and 500 independent evaluation scenarios, and exposes 30 for playback. Archive membership is based on training objectives; held-out points may be dominated. The scalar weight also affects Regret-2 initialization. Search budget excludes initialization and held-out evaluation. Synthetic model only. No production safety validation. Playback speed is simulated seconds per real second. Waiting icons are capped at 24 per direction for readability; counts are uncapped.
+# CA
+Node 22.16+
 
-Visual update: draft-proxy beam scaling retained; length/beam varies from 6.5 to 8. Channel width adapts to available headway spacing, so may become narrower than before. Container bays and refined bow are illustrative, not calibrated dimensions.
+
+
+PowerShell:
+```
+node --experimental-strip-types launch.ts smoke all results/smoke
+node --experimental-strip-types launch.ts full all results/full
+python analyze.py results/full
+```
+
+
+To run demo (localhost port 8000):
+```
+python -m http.server 8000
+```
