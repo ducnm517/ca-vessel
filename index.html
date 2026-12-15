@@ -254,8 +254,8 @@
                     <option>narrow</option>
                     <option>unrestricted</option>
                 </select><label>Arrival uncertainty (min)</label><input id="sigma" type="number" min="0" max="120" value="35"><label>Optimizer</label><select id="mode"><option value="explore">Pareto Exploration</option>
-                    <option value="pls">IRALS-PLS</option>
-                    <option value="hc">IRALS-HC</option>
+                    <option value="pls">CA-PLS</option>
+                    <option value="hc">CA-HC</option>
                 </select><label>Scalar risk weight</label><input id="lambda" type="number" min="0" max="1" step=".05" value=".15"><label>Search budget (seconds)</label><input id="seconds" type="number" min=".2" max="10" step=".2" value="2"><button class="primary" id="run">Optimize</button><button id="cancel" style="width:100%;margin-top:8px" disabled>Cancel</button>
                 <div id="status">Ready</div><progress id="progress" max="1" value="0"></progress>
                 <p class="muted">120 training / 500 held-out scenarios · CVaR 95%</p>
